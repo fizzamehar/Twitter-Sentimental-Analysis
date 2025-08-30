@@ -1,0 +1,3 @@
+Model,Accuracy,F1-Score
+LogisticRegression_model,0.755,0.7550334277315911
+NaiveBayes_model,0.808,0.80639545254262
